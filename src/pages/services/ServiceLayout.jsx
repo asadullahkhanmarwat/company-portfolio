@@ -413,7 +413,7 @@ export function ServiceCTA({ heading, highlight, sub, btn }) {
           </motion.div>
           <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
             <Link
-              to="/services"
+              to="/contact"
               style={{
                 display: "inline-block", padding: "16px 48px",
                 background: "transparent",

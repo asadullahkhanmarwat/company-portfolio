@@ -446,7 +446,7 @@ export default function PropertyManagement() {
               </Link>
             </motion.div>
             <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-              <Link to="/services" style={{
+              <Link to="/contact" style={{
                 display: "inline-block", padding: "16px 44px",
                 background: "transparent", border: `1px solid rgba(138,154,181,0.35)`,
                 color: C.muted, textDecoration: "none",
